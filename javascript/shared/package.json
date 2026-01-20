@@ -20,10 +20,10 @@
 		"@notwoods/webish": "^0.1.1",
 		"tslib": "^2.6.1",
 		"type-fest": "4.10.2",
-		"valibot": "^0.33.3"
+		"valibot": "^1.2.0"
 	},
 	"devDependencies": {
 		"typescript": "^5.1.6",
-		"vitest": "^1.2.2"
+		"vitest": "^1.6.1"
 	}
 }
